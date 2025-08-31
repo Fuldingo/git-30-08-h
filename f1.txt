@@ -3,3 +3,4 @@ drwxr-xr-x 3 fuldingolnx fuldingolnx 4096 Aug 30 21:14 .
 drwxr-xr-x 6 fuldingolnx fuldingolnx 4096 Aug 30 21:12 ..
 drwxr-xr-x 7 fuldingolnx fuldingolnx 4096 Aug 30 21:12 .git
 -rw-r--r-- 1 fuldingolnx fuldingolnx    0 Aug 30 21:14 f1.txt
+otra linea nueva, de nuevo
